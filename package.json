@@ -1,10 +1,10 @@
 {
   "name": "velocity",
   "version": "1.0.0",
-  "description": "velocity email server",
+  "description": "Inbound ESMTP mail server for Node.js with STARTTLS, SMTPUTF8 and SPF sender checks",
   "main": "src/index.js",
   "scripts": {
-    "test": "mocha",
+    "test": "mocha --exit",
     "start": "node src/index.js",
     "dev": "nodemon src/index.js"
   },
@@ -26,12 +26,15 @@
   },
   "homepage": "https://github.com/chinnambhrt/velocity#readme",
   "dependencies": {
-    "chai": "^5.2.0",
     "dotenv": "^16.4.7",
-    "mocha": "^11.1.0",
     "spf-checker": "^1.0.2"
   },
   "devDependencies": {
+    "chai": "^5.2.0",
+    "mocha": "^11.1.0",
     "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
