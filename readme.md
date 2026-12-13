@@ -39,7 +39,7 @@ Each connection gets its own session state. The parser switches between command 
 
 ## Quick start
 
-Requires Node.js 18 or later.
+Requires Node.js 20 or later.
 
 ```sh
 git clone https://github.com/chinnambhrt/velocity.git
@@ -85,7 +85,7 @@ Limits such as maximum connections (100), message size (3 MB) and recipients per
 npm test
 ```
 
-The suite starts a real server and talks to it over TCP: greeting, EHLO capabilities, command ordering, unknown commands and QUIT. CI runs it on Node.js 18, 20 and 22.
+The suite starts a real server and talks to it over TCP: greeting, EHLO capabilities, command ordering, unknown commands and QUIT. CI runs it on Node.js 20, 22 and 24.
 
 ## Project structure
 
